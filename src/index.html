@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homescreen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="fx"></canvas>
+
+  <div class="app" id="app">
+    <!-- Linke Seitenleiste -->
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">HS</div><span id="brandName">Homescreen</span><span class="season-ico" id="seasonIco"></span></div>
+      <div class="search">
+        <label><span id="searchIco"></span><input id="search" placeholder="Suchen" autocomplete="off" spellcheck="false"><kbd>Strg K</kbd></label>
+        <div class="search-results" id="searchResults" hidden></div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="side-bottom">
+        <div class="status-line" id="sideDiscord"><span class="dot"></span><span>Discord …</span></div>
+        <div class="user">
+          <div class="avatar" id="avatar">H</div>
+          <div><b id="userName"></b><small id="sideInfo"></small></div>
+          <button class="icon-btn" id="hideBtn" title="Ausblenden"></button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Hauptbereich -->
+    <main class="main" id="main">
+      <header class="hero">
+        <div class="big-time" id="bigTime"></div>
+        <div class="hero-text">
+          <h1 id="greeting"></h1>
+          <span class="pill" id="seasonPill"></span>
+          <p id="heroLine"></p>
+        </div>
+        <div class="hero-right">
+          <div class="ring" id="heroRing">
+            <svg viewBox="0 0 86 86"><circle class="track" cx="43" cy="43" r="37" fill="none" stroke-width="7"/>
+              <circle class="bar" cx="43" cy="43" r="37" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="232.5" stroke-dashoffset="232.5"/></svg>
+            <div><b id="ringVal">–</b><small>CPU</small></div>
+          </div>
+          <div class="win-ctrl">
+            <button class="icon-btn" id="minBtn" title="Minimieren"></button>
+            <button class="icon-btn" id="fsBtn"></button>
+            <button class="icon-btn" id="monBtn" title="Auf anderen Bildschirm schieben"></button>
+          </div>
+          <button class="btn" id="editBtn"></button>
+          <button class="btn primary" id="addEventBtn"></button>
+        </div>
+      </header>
+
+      <div class="editing-hint" id="editHint"></div>
+      <section class="page" id="page-home"><div class="grid" id="grid"></div></section>
+      <section class="page" id="page-calendar" hidden></section>
+      <section class="page" id="page-notes" hidden></section>
+      <section class="page" id="page-games" hidden></section>
+    </main>
+
+    <!-- Rechte Leiste -->
+    <aside class="rightbar" id="rightbar"></aside>
+  </div>
+
+  <div class="modal" id="settings" hidden></div>
+  <div class="toast" id="toast"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

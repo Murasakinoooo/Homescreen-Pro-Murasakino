@@ -1,0 +1,11 @@
+{
+  "version": "1.1.2",
+  "notes": "League-Profil wird nur aus dem eigenen Client \u00fcbernommen",
+  "pub_date": "2026-12-16T19:20:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3h0ZG5vd2tXaUdxaHd1RGY3N05iUU90Ujd4MWcxdE9sSVpGb3R6Si9xang3eWJLblJxZ1pjWWJhaHIzaXdCbDR6U2RObXFVQmhGWXRuNm9TQkRqQXg2OUlMUS96MUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ4NTMwCWZpbGU6SG9tZXNjcmVlbl8xLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjIKT1hWOUZGa0Z1QWRsY256OXA3NzhxanN6RlA5Umg4RDFjVnFqWTVvMUdYU242QXE1TTIyKzlUN0wxalgyQ0RkUi9GRzFkZ2VQT3VoemRCTjJjUmhiQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/Halgoo/HomescreenPro/main/updates/Homescreen_1.1.2_x64-setup.exe"
+    }
+  }
+}
